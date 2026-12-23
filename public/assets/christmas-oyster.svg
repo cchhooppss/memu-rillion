@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" fill="none">
+  <title>A happy little oyster wearing a Santa hat</title>
+  <ellipse cx="182" cy="273" rx="112" ry="12" fill="#071625" opacity=".4"/>
+  <g stroke="#183c50" stroke-width="5" stroke-linejoin="round">
+    <path d="M62 180C32 155 31 129 53 116C41 89 60 69 86 72C86 43 112 33 135 48C151 22 180 24 194 45C218 26 246 39 248 65C277 56 296 78 287 100C317 108 322 132 300 151C313 175 291 199 259 198L180 230Z" fill="#7ab6b5"/>
+    <path d="M67 170C48 151 50 135 67 125C57 104 71 86 94 89C99 64 120 59 141 70C157 48 177 50 194 65C217 52 237 63 239 83C263 79 280 96 274 113C297 123 297 140 282 154C287 174 270 187 249 186L181 218Z" fill="#d6e6db" stroke-width="3"/>
+    <g stroke="#8cb9b4" stroke-width="3" stroke-linecap="round">
+      <path d="M180 208L141 74M177 208L99 93M175 210L72 128M185 208L194 69M188 209L236 88M190 211L269 117M193 214L279 155"/>
+    </g>
+    <path d="M52 200C72 167 116 166 179 175C245 159 292 178 310 205C310 235 256 268 181 272C113 269 55 240 52 200Z" fill="#629eab"/>
+    <path d="M61 202C84 180 132 180 181 187C230 175 280 187 301 205C280 235 226 251 180 252C124 251 81 231 61 202Z" fill="#e6b9ca" stroke-width="3"/>
+    <path d="M77 205C106 186 147 192 182 197C226 186 266 196 285 208C254 228 215 238 180 239C137 237 99 222 77 205Z" fill="#f7dce1" stroke="#c48eab" stroke-width="2"/>
+    <path d="M109 204C106 184 122 172 140 173C143 149 168 140 190 153C215 142 238 155 239 177C258 183 259 204 244 216C226 229 200 230 179 226C151 232 121 224 109 204Z" fill="#fff0c9" stroke-width="4"/>
+    <path d="M136 184C142 162 171 158 188 171C200 180 193 191 183 190" stroke="#e5c99c" stroke-width="3" stroke-linecap="round"/>
+    <path d="M167 204Q179 218 192 203" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <ellipse cx="149" cy="201" rx="11" ry="6" fill="#f2a6b2" opacity=".8"/>
+  <ellipse cx="212" cy="201" rx="11" ry="6" fill="#f2a6b2" opacity=".8"/>
+  <ellipse cx="157" cy="192" rx="4.5" ry="6" fill="#183c50"/>
+  <ellipse cx="203" cy="192" rx="4.5" ry="6" fill="#183c50"/>
+  <circle cx="158" cy="190" r="1.5" fill="white"/>
+  <circle cx="204" cy="190" r="1.5" fill="white"/>
+  <g transform="rotate(-12 158 70)" stroke="#183c50" stroke-width="4" stroke-linejoin="round">
+    <path d="M102 74C112 39 128 7 165 10C190 9 210 28 217 49L199 55C192 38 182 31 170 32C178 44 183 60 184 77Z" fill="#ed5369"/>
+    <path d="M113 67C126 39 137 21 157 17" stroke="#ff8c97" stroke-width="5" stroke-linecap="round"/>
+    <path d="M99 69Q141 57 184 70L188 90Q142 78 101 91Q92 80 99 69Z" fill="#fff8e9"/>
+    <circle cx="214" cy="54" r="14" fill="#fff8e9"/>
+    <path d="M106 83Q143 72 179 83" stroke="#e9dfcf" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g fill="#ffd166">
+    <path d="M30 176L34 186L44 190L34 194L30 204L26 194L16 190L26 186Z"/>
+    <path d="M316 57L320 67L330 71L320 75L316 85L312 75L302 71L312 67Z"/>
+    <path d="M310 235L313 241L320 244L313 247L310 254L307 247L300 244L307 241Z"/>
+  </g>
+  <g stroke="#8cdfff" stroke-width="2" opacity=".6">
+    <circle cx="34" cy="90" r="5"/>
+    <circle cx="324" cy="154" r="7"/>
+    <circle cx="46" cy="244" r="4"/>
+  </g>
+</svg>

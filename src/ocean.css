@@ -1,0 +1,25 @@
+.ocean{position:fixed;inset:0;z-index:-3;overflow:hidden;pointer-events:none;background:#061526}
+.ocean-sky{position:absolute;inset:0 0 30%;background:url('/assets/bg-sky.webp') center 68%/cover no-repeat;filter:brightness(.35) saturate(.6) hue-rotate(12deg);transition:opacity 1.4s}
+.ocean-submerged .ocean-sky{opacity:0}
+.sea-space{position:absolute;inset:0;overflow:hidden;transition:top 1.5s cubic-bezier(.22,1,.36,1)}
+.ocean-surface .sea-space{top:59%}
+.ocean-water{position:absolute;inset:0;background:linear-gradient(#0d3855,#08182b 70%,#050e1b)}
+.ocean-art{position:absolute;inset:-4% 0 -48%;background-position:center;background-repeat:no-repeat;background-size:100% 100%;image-rendering:pixelated;transform:translate3d(0,var(--camera-shift),0);will-change:transform}
+.ocean-shallows{background-image:url('/assets/bg-top.webp');filter:brightness(.85)}
+.ocean-midnight{background-image:url('/assets/bg-mid.webp');filter:brightness(1.45)}
+.ocean-trench{background-image:url('/assets/bg-trench.webp');filter:brightness(1.25)}
+.ocean-surface .ocean-art{inset:-70% 0 -20%}
+.ocean-floor{position:absolute;inset:45% 0 0;background:url('/assets/water-bg.webp') center bottom/100% 100% no-repeat;mask-image:linear-gradient(transparent,#000 60%);image-rendering:pixelated}
+.ocean-sunbeams{position:absolute;inset:-20% -10%;background:linear-gradient(110deg,transparent 26%,#97e1ff0a 27%,#97e1ff0f 29%,transparent 32%,transparent 52%,#97e1ff0a 55%,transparent 58%);transform-origin:50% 0;animation:ocean-light-sway 16s ease-in-out infinite alternate}
+.ocean-fauna{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
+.ocean-vignette{position:absolute;inset:0;background:linear-gradient(#030c1844,transparent 25%,transparent 78%,#03091388),radial-gradient(ellipse at 50% 45%,transparent 40%,#02091355)}
+.ocean-surface .sea-space:after{content:'';position:absolute;top:0;left:-5%;width:110%;height:8px;border-top:2px solid #9edce57a;border-radius:50%;background:#3f8fa333;animation:ocean-light-sway 6s ease-in-out infinite alternate}
+@keyframes ocean-light-sway{from{transform:translateX(-1%) rotate(-2deg)}to{transform:translateX(1%) rotate(2deg)}}
+@media(max-width:700px){
+  .ocean-art{inset:-2% -8% -42%}
+  .ocean-surface .ocean-art{inset:-40% -8% -25%}
+}
+@media(prefers-reduced-motion:reduce){
+  .sea-space,.ocean-sky{transition:none}
+  .ocean-sunbeams,.ocean-surface .sea-space:after{animation:none}
+}
