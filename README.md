@@ -1,5 +1,7 @@
 # Memu-rillion · the Christmas dive
 
+[Play Memu-rillion](https://cchhooppss.github.io/memu-rillion/) · [Public repository](https://github.com/cchhooppss/memu-rillion)
+
 A small React + TypeScript + Vite trivia gift game. Eight personal questions, original Krillion ocean/creature assets, Christmas decorations, mystery clues, and unlimited replay. No backend or external runtime requests.
 
 ## Run
@@ -65,4 +67,4 @@ Cloudflare Pages, Netlify, and Vercel can also host the build:
 
 For manual deployment, build and upload the contents of `dist`. All assets are served from the same host. Root hosting works by default; for a subdirectory use `BASE_PATH=/your-subdirectory/ npm run build`. GitHub Actions sets this automatically. No application API keys or backend services are needed.
 
-See **`ASSETS.md`** for original asset attribution and reuse status. Public deployment has not been performed.
+See **`ASSETS.md`** for original asset attribution and reuse status. This repository deploys to GitHub Pages through the included GitHub Actions workflow.
